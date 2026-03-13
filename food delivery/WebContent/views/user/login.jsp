@@ -7,8 +7,8 @@
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <meta name="description"
-                content="Login to FoodExpress - Order delicious food from your favorite restaurants">
-            <title>Login | FoodExpress - Online Food Delivery</title>
+                content="Login to FoodieHub - Order delicious food from your favorite restaurants">
+            <title>Login | FoodieHub - Online Food Delivery</title>
 
             <!-- Google Fonts -->
             <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,7 @@
                         <!-- Logo -->
                         <div class="brand-logo">
                             <div class="brand-logo-icon">🍕</div>
-                            <span class="brand-logo-text">FoodExpress</span>
+                            <span class="brand-logo-text">FoodieHub</span>
                         </div>
 
                         <!-- Title -->

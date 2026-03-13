@@ -6,7 +6,7 @@
         <head>
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>Home | FoodExpress</title>
+            <title>Home | FoodieHub</title>
             <link
                 href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
                 rel="stylesheet">
@@ -44,7 +44,7 @@
                 <div class="nav-container">
                     <a href="${pageContext.request.contextPath}/home" class="nav-logo">
                         <span class="logo-icon">🍕</span>
-                        <span class="logo-text">FoodExpress</span>
+                        <span class="logo-text">FoodieHub</span>
                     </a>
 
                     <div class="location-selector" id="openLocationModal">
@@ -255,7 +255,7 @@
                     <div class="footer-content">
                         <div class="footer-brand">
                             <span class="logo-icon">🍕</span>
-                            <span class="logo-text">FoodExpress</span>
+                            <span class="logo-text">FoodieHub</span>
                             <p>Delivering happiness to your doorstep</p>
                         </div>
                         <div class="footer-links">
@@ -269,7 +269,7 @@
                         </div>
                     </div>
                     <div class="footer-bottom">
-                        <p>&copy; 2026 FoodExpress. All rights reserved.</p>
+                        <p>&copy; 2026 FoodieHub. All rights reserved.</p>
                     </div>
                 </div>
             </footer>

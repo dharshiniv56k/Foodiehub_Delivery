@@ -5,7 +5,7 @@
          version="4.0"
          metadata-complete="true">
     
-    <display-name>FoodExpress</display-name>
+    <display-name>FoodieHub</display-name>
     
     <welcome-file-list>
         <welcome-file>index.jsp</welcome-file>

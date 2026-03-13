@@ -1,6 +1,6 @@
 @echo off
 echo ========================================
-echo   FoodExpress Database Setup
+echo   FoodieHub Database Setup
 echo ========================================
 echo.
 
@@ -16,11 +16,11 @@ if %ERRORLEVEL% EQU 0 (
     echo   SUCCESS! Database setup complete!
     echo ========================================
     echo.
-    echo Persisting database password to environment variable FOODEXPRESS_DB_PASSWORD...
-    setx FOODEXPRESS_DB_PASSWORD "%MYSQL_PASSWORD%" >nul
+    echo Persisting database password to environment variable FOODIEHUB_DB_PASSWORD...
+    setx FOODIEHUB_DB_PASSWORD "%MYSQL_PASSWORD%" >nul
     if %ERRORLEVEL% EQU 0 (
-        echo Environment variable FOODEXPRESS_DB_PASSWORD set successfully.
-        echo You can keep DBConnection.java as-is; the app will read the password from FOODEXPRESS_DB_PASSWORD.
+        echo Environment variable FOODIEHUB_DB_PASSWORD set successfully.
+        echo You can keep DBConnection.java as-is; the app will read the password from FOODIEHUB_DB_PASSWORD.
     ) else (
         echo Failed to set environment variable persistently. You may update DBConnection.java manually.
     )

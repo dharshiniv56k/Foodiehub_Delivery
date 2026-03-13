@@ -5,7 +5,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>FoodExpress - Online Food Delivery</title>
+        <title>FoodieHub - Online Food Delivery</title>
         <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
         <link
             href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
@@ -114,7 +114,7 @@
             <div class="hero-content">
                 <div class="hero-logo">
                     <span class="hero-logo-icon">🍕</span>
-                    <span class="hero-logo-text">FoodExpress</span>
+                    <span class="hero-logo-text">FoodieHub</span>
                 </div>
                 <h1 class="hero-title">Delicious Food,<br>Delivered Fast</h1>
                 <p class="hero-subtitle">Order from hundreds of restaurants and get your favorite meals delivered right

@@ -1,5 +1,5 @@
 -- =====================================================
--- FoodExpress Database Schema
+-- FoodieHub Database Schema
 -- Online Food Delivery Application
 -- =====================================================
 
@@ -121,7 +121,8 @@ CREATE TABLE IF NOT EXISTS order_details (
 -- INSERT DEFAULT ADMIN USER
 -- =====================================================
 INSERT INTO user (full_name, email, password, phone, address, role) 
-VALUES ('Admin User', 'admin@foodexpress.com', 'admin123', '9999999999', 'FoodExpress HQ', 'admin')
+VALUES ('Admin User', 'admin@foodiehub.com', 'admin123', '9999999999', 'FoodieHub HQ', 'admin'),
+       ('Dharshini', 'dharshini56k@gmail.com', 'dharshini@123', '9876543210', 'Sample Address', 'customer')
 ON DUPLICATE KEY UPDATE email = email;
 
 -- =====================================================

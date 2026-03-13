@@ -18,7 +18,7 @@
             <div class="admin-layout">
                 <aside class="admin-sidebar">
                     <div class="sidebar-header"><span class="logo-icon">🍕</span><span
-                            class="logo-text">FoodExpress</span></div>
+                            class="logo-text">FoodieHub</span></div>
                     <nav class="sidebar-nav">
                         <a href="${pageContext.request.contextPath}/admin/dashboard" class="nav-item">📊 Dashboard</a>
                         <a href="${pageContext.request.contextPath}/admin/restaurants" class="nav-item">🏪

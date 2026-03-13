@@ -1,4 +1,4 @@
-# 🍕 FoodExpress - Online Food Delivery Application
+# 🍕 FoodieHub - Online Food Delivery Application
 
 A complete web-based Online Food Delivery Application developed using Java JEE technologies following the MVC (Model-View-Controller) architecture.
 
@@ -47,7 +47,7 @@ A complete web-based Online Food Delivery Application developed using Java JEE t
 ## 📁 Project Structure
 
 ```
-FoodExpress/
+FoodieHub/
 ├── src/
 │   └── com/fooddelivery/
 │       ├── model/                    # Java Beans
@@ -185,16 +185,16 @@ SELECT * FROM restaurant;
 3. Start Tomcat: `bin/startup.bat` (Windows) or `bin/startup.sh` (Linux/Mac)
 
 ### Access the Application
-- **Home Page**: http://localhost:8080/FoodExpress/
-- **User Login**: http://localhost:8080/FoodExpress/login
-- **Admin Login**: http://localhost:8080/FoodExpress/admin/login
+- **Home Page**: http://localhost:8080/FoodieHub/
+- **User Login**: http://localhost:8080/FoodieHub/login
+- **Admin Login**: http://localhost:8080/FoodieHub/admin/login
 
 ## 🔑 Default Credentials
 
 ### Admin Account
 | Field | Value |
 |-------|-------|
-| Email | `admin@foodexpress.com` |
+| Email | `admin@foodiehub.com` |
 | Password | `admin123` |
 
 ### Sample User (Register a new account)
@@ -278,4 +278,4 @@ This project is created for educational purposes as a Final Year Engineering Pro
 
 ---
 
-**FoodExpress** - Delivering Happiness to Your Doorstep! 🍕🚀
+**FoodieHub** - Delivering Happiness to Your Doorstep! 🍕🚀

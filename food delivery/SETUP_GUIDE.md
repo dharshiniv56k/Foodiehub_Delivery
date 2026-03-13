@@ -1,6 +1,6 @@
-# 🚀 FoodExpress - Quick Setup Guide
+# 🚀 FoodieHub - Quick Setup Guide
 
-Welcome! This guide will help you set up the FoodExpress application on your Windows machine.
+Welcome! This guide will help you set up the FoodieHub application on your Windows machine.
 
 ---
 
@@ -83,9 +83,9 @@ private static final String DB_PASSWORD = "YOUR_MYSQL_PASSWORD";
 7. Click **Finish**
 
 ### Option B: Manual Deployment
-1. Copy the entire project folder to `C:\tomcat9\webapps\FoodExpress`
+1. Copy the entire project folder to `C:\tomcat9\webapps\FoodieHub`
 2. Start Tomcat: Run `C:\tomcat9\bin\startup.bat`
-3. Open browser: http://localhost:8080/FoodExpress/
+3. Open browser: http://localhost:8080/FoodieHub/
 
 ---
 
@@ -93,12 +93,12 @@ private static final String DB_PASSWORD = "YOUR_MYSQL_PASSWORD";
 
 | Page | URL |
 |------|-----|
-| **Home** | http://localhost:8080/FoodExpress/ |
-| **User Login** | http://localhost:8080/FoodExpress/login |
-| **Admin Login** | http://localhost:8080/FoodExpress/admin/login |
+| **Home** | http://localhost:8080/FoodieHub/ |
+| **User Login** | http://localhost:8080/FoodieHub/login |
+| **Admin Login** | http://localhost:8080/FoodieHub/admin/login |
 
 ### Default Admin Credentials
-- **Email**: `admin@foodexpress.com`
+- **Email**: `admin@foodiehub.com`
 - **Password**: `admin123`
 
 ---
@@ -142,4 +142,4 @@ food delivery/
 
 ---
 
-🎉 **You're all set! Enjoy building with FoodExpress!**
+🎉 **You're all set! Enjoy building with FoodieHub!**

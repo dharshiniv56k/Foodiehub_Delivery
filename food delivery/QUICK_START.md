@@ -1,4 +1,4 @@
-# 🚀 FoodExpress - Quick Start Guide
+# 🚀 FoodieHub - Quick Start Guide
 
 ## ✅ What's Already Done For You
 
@@ -58,12 +58,12 @@
 
 | Page | URL |
 |------|-----|
-| **Home** | http://localhost:8080/FoodExpress/ |
-| **User Login** | http://localhost:8080/FoodExpress/login |
-| **Admin Panel** | http://localhost:8080/FoodExpress/admin/login |
+| **Home** | http://localhost:8080/FoodieHub/ |
+| **User Login** | http://localhost:8080/FoodieHub/login |
+| **Admin Panel** | http://localhost:8080/FoodieHub/admin/login |
 
 ### Admin Credentials
-- **Email**: `admin@foodexpress.com`
+- **Email**: `admin@foodiehub.com`
 - **Password**: `admin123`
 
 ---

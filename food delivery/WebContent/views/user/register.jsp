@@ -6,8 +6,8 @@
         <head>
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <meta name="description" content="Create your FoodExpress account and start ordering delicious food">
-            <title>Create Account | FoodExpress - Online Food Delivery</title>
+            <meta name="description" content="Create your FoodieHub account and start ordering delicious food">
+            <title>Create Account | FoodieHub - Online Food Delivery</title>
 
             <!-- Google Fonts -->
             <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,7 @@
                         <!-- Logo -->
                         <div class="brand-logo">
                             <div class="brand-logo-icon">🍕</div>
-                            <span class="brand-logo-text">FoodExpress</span>
+                            <span class="brand-logo-text">FoodieHub</span>
                         </div>
 
                         <!-- Title -->

@@ -7,7 +7,7 @@
             <head>
                 <meta charset="UTF-8">
                 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-                <title>Checkout | FoodExpress</title>
+                <title>Checkout | FoodieHub</title>
                 <link
                     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
                     rel="stylesheet">
@@ -31,7 +31,7 @@
                     <div class="nav-container">
                         <a href="${pageContext.request.contextPath}/home" class="nav-logo">
                             <span class="logo-icon">🍕</span>
-                            <span class="logo-text">FoodExpress</span>
+                            <span class="logo-text">FoodieHub</span>
                         </a>
                         <div class="nav-links">
                             <a href="${pageContext.request.contextPath}/home" class="nav-link">Home</a>
@@ -175,7 +175,7 @@
                         <div class="payment-sidebar">
                             <div class="sidebar-header">
                                 <div class="store-initial" style="background: rgba(255,255,255,0.2) !important;">F</div>
-                                <div class="store-name" style="font-size: 1.25rem !important;">FoodExpress</div>
+                                <div class="store-name" style="font-size: 1.25rem !important;">FoodieHub</div>
                             </div>
                             
                             <div class="price-summary-box">
@@ -261,7 +261,7 @@
                                         </div>
                                         
                                         <div class="qr-main-box">
-                                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=foodexpress-payment-mock" alt="Payment QR" class="qr-image">
+                                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=foodiehub-payment-mock" alt="Payment QR" class="qr-image">
                                         </div>
                                         
                                         <p class="scan-instructions">Scan the QR using any UPI App</p>
@@ -315,7 +315,7 @@
                                         '<div class="qr-timer-box">⏳ <span id="paymentTimer">09:59</span></div>' +
                                     '</div>' +
                                     '<div class="qr-main-box">' +
-                                        '<img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=foodexpress-pay&color=ea580c" class="qr-image" alt="Scan to Pay">' +
+                                        '<img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=foodiehub-pay&color=ea580c" class="qr-image" alt="Scan to Pay">' +
                                     '</div>' +
                                     '<div style="text-align:center; margin-top:0.5rem;">' +
                                         '<p style="font-weight:700; color:#333; margin:0;">Scan QR using any UPI App</p>' +

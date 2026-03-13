@@ -13,7 +13,7 @@ public class DBConnection {
     // Database Configuration - Update these values according to your setup
     private static final String DB_URL = "jdbc:mysql://localhost:3306/food_delivery_db";
     private static final String DB_USER = "root";
-    private static final String DB_PASSWORD = ""; // Leave empty to pick up FOODEXPRESS_DB_PASSWORD env var
+    private static final String DB_PASSWORD = ""; // Leave empty to pick up FOODIEHUB_DB_PASSWORD env var
     private static final String DB_DRIVER = "com.mysql.cj.jdbc.Driver";
     
     /**
@@ -21,12 +21,12 @@ public class DBConnection {
      * @return Connection object
      */
     public static Connection getConnection() {
-        String[] commonPasswords = {DB_PASSWORD, "root", "password", "1234", "123456", "admin", "foodexpress"};
+        String[] commonPasswords = {DB_PASSWORD, "root", "password", "1234", "123456", "admin", "foodiehub"};
         
         System.out.println("Attempting to connect to: " + DB_URL + " as " + DB_USER);
 
         // Prefer environment variable if it exists
-        String envPwd = System.getenv("FOODEXPRESS_DB_PASSWORD");
+        String envPwd = System.getenv("FOODIEHUB_DB_PASSWORD");
         if (envPwd != null && !envPwd.isEmpty()) {
             commonPasswords = new String[]{envPwd};
         }

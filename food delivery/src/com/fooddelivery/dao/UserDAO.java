@@ -45,7 +45,7 @@ public class UserDAO {
         User defaultAdmin = new User();
         defaultAdmin.setUserId(998);
         defaultAdmin.setFullName("Admin User");
-        defaultAdmin.setEmail("admin@foodexpress.com");
+        defaultAdmin.setEmail("admin@foodiehub.com");
         defaultAdmin.setPassword("admin123");
         defaultAdmin.setPhone("9999999999");
         defaultAdmin.setRole("admin");
@@ -62,6 +62,17 @@ public class UserDAO {
         deliveryPartner.setRole("delivery_partner");
         deliveryPartner.setStatus("active");
         demoUsers.add(deliveryPartner);
+
+        // User requested account
+        User dharshiniUser = new User();
+        dharshiniUser.setUserId(1002);
+        dharshiniUser.setFullName("Dharshini");
+        dharshiniUser.setEmail("dharshini56k@gmail.com");
+        dharshiniUser.setPassword("dharshini@123");
+        dharshiniUser.setPhone("9876543210");
+        dharshiniUser.setRole("customer");
+        dharshiniUser.setStatus("active");
+        demoUsers.add(dharshiniUser);
     }
 
     /**

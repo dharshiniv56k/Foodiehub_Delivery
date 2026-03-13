@@ -7,7 +7,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard | FoodExpress</title>
+    <title>Admin Dashboard | FoodieHub</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -21,7 +21,7 @@
         <aside class="admin-sidebar">
             <div class="sidebar-header">
                 <span class="logo-icon">🍕</span>
-                <span class="logo-text">FoodExpress</span>
+                <span class="logo-text">FoodieHub</span>
             </div>
             <nav class="sidebar-nav">
                 <a href="${pageContext.request.contextPath}/admin/dashboard" class="nav-item active">

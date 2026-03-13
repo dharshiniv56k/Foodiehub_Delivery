@@ -6,7 +6,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forgot Password | FoodExpress</title>
+    <title>Forgot Password | FoodieHub</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css?v=1.1">
     <style>
@@ -42,7 +42,7 @@
                 <div class="auth-form-header">
                     <div class="brand-logo" style="justify-content: center; margin-bottom: 1.5rem;">
                         <div class="brand-logo-icon">🍕</div>
-                        <span class="brand-logo-text">FoodExpress</span>
+                        <span class="brand-logo-text">FoodieHub</span>
                     </div>
                     <h2>Account Recovery</h2>
                     <p>${step == 'reset' ? 'Set a new secure password for your account' : 'Enter your email to reset your password'}</p>
